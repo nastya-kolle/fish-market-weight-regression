@@ -54,7 +54,7 @@ The dataset contains 159 samples of 7 fish species sold at market, with weight (
 - This makes physical sense: a fish's weight scales roughly with the cube of a linear measurement (volume), so a power-law fit describes the data better than a plain linear one.
 - The decision tree performed reasonably well without any feature transformation:
 
-![Decision tree structure](decision_tree_viz.png)
+![Decision tree structure](decision_tree_vlz.png)
 
 - It was also used to illustrate **overfitting** (deep tree, high variance, near-perfect train R² but poor test R²) versus **underfitting** (shallow tree, high bias) versus a well-fit intermediate depth:
 
